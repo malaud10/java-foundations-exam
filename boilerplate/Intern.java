@@ -41,7 +41,7 @@ public class Intern extends Employee {
 
             @Override
             public double getBonus() {
-            return 0;
+            return 0; // Interns don't get bonuses
         }
 
     

@@ -80,19 +80,19 @@ public class Main {
         // Each try/catch should print the error message gracefully
 
         try {
-            manager.removeEmployee(10);
+            manager.removeEmployee(10); 
                     } catch (IllegalArgumentException e) {
             System.out.println("Error: " + e.getMessage());
         }
         try {
-            manager.promoteToManager(5,10 );
+            manager.promoteToManager(5,10 ); 
         }catch (IllegalArgumentException e) {
             System.out.println("Error: " + e.getMessage());
         }
         try {
-            Employee invalidEmp = new Employee(7, "ahmed" , "IT", -555);
+            Employee invalidEmp = new Employee(7, "ahmed" , "HR", -555);
         } catch (IllegalArgumentException e) {
-            System.out.println("Error: " + e.getMessage());
+            System.out.println("Error: " + e.getMessage()); 
         }
 
 
